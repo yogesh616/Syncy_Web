@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom';
 import { getDocs, query, collection, where, doc,  getDoc } from 'firebase/firestore';
-import { db, auth } from '../firebase';
+import { db, auth } from '../../firebase';
 import { useEffect, useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';
 function Playlist() {

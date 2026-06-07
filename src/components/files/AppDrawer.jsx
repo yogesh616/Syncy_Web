@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import './AppDrawer.css'; // Link the CSS file for styling
-import Loader from './Loader';
-import { usePlayer } from '../Context/Context';
+import Loader from '../loader/Loader';
+import { usePlayer } from '../../Context/Context';
 import { FaPause, FaPlay } from 'react-icons/fa';
 
 const AppDrawer = () => {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { usePlayer } from '../Context/Context';
+import { usePlayer } from '../../Context/Context';
 import Loader from './Loader';
 
 function TopArtist() {

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import { usePlayer } from '../Context/Context'
-import { useSleep } from '../Context/AutoSleepContext'
+import { usePlayer } from '../../Context/Context'
+import { useSleep } from '../../Context/AutoSleepContext'
 
 function Sleep() {
   const { setIsPlaying } = usePlayer()
