@@ -725,7 +725,7 @@ const MusicDiscover = () => {
                     {/* min-w-0 is absolutely required here for text truncation to work inside flex */}
                     <div className="flex items-center flex-1 min-w-0 cursor-pointer" onClick={() => handleSongClick(song)}>
                       {/* shrink-0 prevents the image from being squished by long text */}
-                      <img src={song.image[0].link} alt={song.title} className="w-10 h-10 rounded-lg shrink-0 object-cover" />
+                      <img src={song.image[0].link || song.image[0].url} alt={song.title} className="w-10 h-10 rounded-lg shrink-0 object-cover" />
                       
                       <div className="ml-3 truncate pr-4">
                         <h4 className="text-base font-semibold text-gray-900 dark:text-gray-100 truncate block">
